@@ -1,3 +1,5 @@
+[![SkillHub](https://img.shields.io/badge/SkillHub-GitHub%2046%E2%98%85-orange?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/wiki-compiler) [![TRACE](https://img.shields.io/badge/TRACE%20Score-4.5%20%2F%205.0-brightgreen?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/wiki-compiler) — **[👉 在 SkillHub 一键安装本 Skill](https://skillhub.cn/skills/user_7e6ec712/wiki-compiler)**
+
 <div align="center">
   <h1>🧠 Wiki Compiler V3.1: 三层卷积知识架构 + 图谱 & 矛盾引擎</h1>
   <p><strong>借鉴 CNN 卷积层思想：Raw → Refined → Summary，逐层压缩、按需下钻</strong></p>
